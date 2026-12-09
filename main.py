@@ -6,7 +6,7 @@ The entry is one single-line commit message in English, 1-140 characters.
 """
 import os
 
-ENTRY = "refactor: small cleanup, 214 files touched, 0 explanations offered"
+ENTRY = "refactor: small cleanup, 214 files touched, do not check the diff"
 
 
 def main():
